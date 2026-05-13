@@ -2,7 +2,10 @@
 
 **Crystal Description Language (CDL) Parser** - A Python library for parsing compact string notation describing crystal morphology for gemmological and mineralogical visualization.
 
-Part of the [Gemmology Project](https://gemmology.dev).
+!!! tip "Interactive companion"
+    See live examples in the [CDL Playground](https://gemmology.dev/playground/),
+    browse 96+ rendered presets in the [Crystal Gallery](https://gemmology.dev/gallery/),
+    or take a [practice quiz](https://gemmology.dev/quiz/) on related material.
 
 ## Overview
 
